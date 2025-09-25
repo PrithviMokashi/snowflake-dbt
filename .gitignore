@@ -1,0 +1,3 @@
+logs
+venv
+dbt_dag/dags/__pycache__
